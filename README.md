@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/milkesaT/CP/tree/master/0011-container-with-most-water) |
+| [0046-permutations](https://github.com/milkesaT/CP/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/milkesaT/CP/tree/master/0049-group-anagrams) |
 | [0078-subsets](https://github.com/milkesaT/CP/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/milkesaT/CP/tree/master/0088-merge-sorted-array) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/milkesaT/CP/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/milkesaT/CP/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/milkesaT/CP/tree/master/0078-subsets) |
 ## Bubble Sort
