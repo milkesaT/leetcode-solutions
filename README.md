@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/milkesaT/CP/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/milkesaT/CP/tree/master/0326-power-of-three) |
 | [0486-predict-the-winner](https://github.com/milkesaT/CP/tree/master/0486-predict-the-winner) |
+| [1041-robot-bounded-in-circle](https://github.com/milkesaT/CP/tree/master/1041-robot-bounded-in-circle) |
 | [1512-number-of-good-pairs](https://github.com/milkesaT/CP/tree/master/1512-number-of-good-pairs) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/milkesaT/CP/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/milkesaT/CP/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/milkesaT/CP/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/milkesaT/CP/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/milkesaT/CP/tree/master/0771-jewels-and-stones) |
+| [1041-robot-bounded-in-circle](https://github.com/milkesaT/CP/tree/master/1041-robot-bounded-in-circle) |
 | [1108-defanging-an-ip-address](https://github.com/milkesaT/CP/tree/master/1108-defanging-an-ip-address) |
 | [1189-maximum-number-of-balloons](https://github.com/milkesaT/CP/tree/master/1189-maximum-number-of-balloons) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/milkesaT/CP/tree/master/1221-split-a-string-in-balanced-strings) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0832-flipping-an-image](https://github.com/milkesaT/CP/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/milkesaT/CP/tree/master/0867-transpose-matrix) |
+| [1041-robot-bounded-in-circle](https://github.com/milkesaT/CP/tree/master/1041-robot-bounded-in-circle) |
 | [1929-concatenation-of-array](https://github.com/milkesaT/CP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/milkesaT/CP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/milkesaT/CP/tree/master/2161-partition-array-according-to-given-pivot) |
