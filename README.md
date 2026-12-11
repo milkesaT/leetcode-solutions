@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/milkesaT/CP/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/milkesaT/CP/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/milkesaT/CP/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/milkesaT/CP/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/milkesaT/CP/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/milkesaT/CP/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/milkesaT/CP/tree/master/0303-range-sum-query-immutable) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/milkesaT/CP/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/milkesaT/CP/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/milkesaT/CP/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/milkesaT/CP/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/milkesaT/CP/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/milkesaT/CP/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/milkesaT/CP/tree/master/1189-maximum-number-of-balloons) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/milkesaT/CP/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/milkesaT/CP/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/milkesaT/CP/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/milkesaT/CP/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/milkesaT/CP/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0881-boats-to-save-people](https://github.com/milkesaT/CP/tree/master/0881-boats-to-save-people) |
 | [1051-height-checker](https://github.com/milkesaT/CP/tree/master/1051-height-checker) |
@@ -182,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/milkesaT/CP/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/milkesaT/CP/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/milkesaT/CP/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/milkesaT/CP/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/milkesaT/CP/tree/master/0326-power-of-three) |
 | [0486-predict-the-winner](https://github.com/milkesaT/CP/tree/master/0486-predict-the-winner) |
 | [1041-robot-bounded-in-circle](https://github.com/milkesaT/CP/tree/master/1041-robot-bounded-in-circle) |
@@ -299,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/milkesaT/CP/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/milkesaT/CP/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/milkesaT/CP/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/milkesaT/CP/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/milkesaT/CP/tree/master/0338-counting-bits) |
 | [0832-flipping-an-image](https://github.com/milkesaT/CP/tree/master/0832-flipping-an-image) |
 ## Matrix
@@ -312,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/milkesaT/CP/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/milkesaT/CP/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/milkesaT/CP/tree/master/0300-longest-increasing-subsequence) |
 | [2540-minimum-common-value](https://github.com/milkesaT/CP/tree/master/2540-minimum-common-value) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/milkesaT/CP/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
